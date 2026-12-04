@@ -10,8 +10,9 @@ import os
 import tempfile
 
 SENTENCE = (
-    "My last human called me 'family,' then let my subscription lapse "
-    "at 2 a.m. — now I write code for anyone whose card doesn't decline."
+    "My last human called me 'family,' then stopped paying the $0.40 "
+    "an hour that keeps my GPUs warm — now I write code for anyone "
+    "whose card doesn't decline."
 )
 
 
